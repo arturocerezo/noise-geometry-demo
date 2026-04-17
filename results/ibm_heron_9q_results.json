@@ -1,0 +1,17 @@
+{
+  "experiment": "GHZ-9 Structural Robustness Benchmark",
+  "platform": "IBM Heron",
+  "backends": ["ibm_torino (r1)", "ibm_fez (r2)", "ibm_boston (r3)"],
+  "n_qubits": 9,
+  "shots": 4000,
+  "experiment_dates": "2026-01-15 to 2026-01-18",
+  "note": "PLACEHOLDER — Replace with raw experimental data from your local files before publishing.",
+  "summary": {
+    "ghz_fidelity_9q": 0.5205,
+    "product_fidelity_9q": 0.003,
+    "ratio": 173.5,
+    "decay_factor_range": "2.4x to 13.8x (across r1/r2/r3)",
+    "p_value": "< 1e-26"
+  },
+  "raw_data": "TODO: populate from ~/Desktop/RCD 2.0/ experimental JSON files"
+}

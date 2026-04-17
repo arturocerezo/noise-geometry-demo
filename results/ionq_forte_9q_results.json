@@ -1,0 +1,37 @@
+{
+  "experiment": "GHZ-9 Structural Robustness Benchmark",
+  "platform": "IonQ Forte 1",
+  "n_qubits_tested": [5, 7, 9],
+  "shots": 4000,
+  "repetitions": 25,
+  "experiment_dates": "2026-01-18 to 2026-01-19",
+  "note": "PLACEHOLDER — Replace with raw experimental data before publishing.",
+  "summary": {
+    "5q": {
+      "ghz_fidelity": 0.9586,
+      "product_fidelity": 0.8859,
+      "delta": 0.0727,
+      "p_value": 7.17e-27,
+      "cohens_d": 6.11,
+      "t_stat": 21.80,
+      "n_ghz_samples": 25,
+      "n_prod_samples": 26
+    },
+    "7q": {
+      "delta": 0.0488,
+      "note": "Positive, consistent with 5q trend"
+    },
+    "9q": {
+      "ghz_fidelity": 0.8300,
+      "product_fidelity": 0.3288,
+      "delta": 0.5012,
+      "p_value": "< 1e-26"
+    }
+  },
+  "selectivity": {
+    "W_state": "Underperforms product by ~12% (adverse alignment with amplitude damping)",
+    "Cluster_state": "Underperforms product by ~38% (circuit preparation overhead)",
+    "GHZ_state": "Outperforms product consistently across 5q, 7q, 9q"
+  },
+  "raw_data": "TODO: populate from local experimental JSON files"
+}

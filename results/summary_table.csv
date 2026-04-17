@@ -1,0 +1,12 @@
+platform,qubits,family,fidelity,depth,2q_gates,p_value,cohens_d,notes
+IBM Heron,9,GHZ,0.5205,9,8,< 1e-26,,ibm_fez r2
+IBM Heron,9,Product,0.003,1,0,< 1e-26,,ibm_fez r2
+IonQ Forte,5,GHZ,0.9586,5,4,7.17e-27,6.11,
+IonQ Forte,5,Product,0.8859,1,0,7.17e-27,6.11,
+IonQ Forte,9,GHZ,0.83,9,8,< 1e-26,,
+IonQ Forte,9,Product,0.3288,1,0,< 1e-26,,
+IonQ Forte,5,W,0.77,,,,"Underperforms product — adverse AD alignment"
+IonQ Forte,5,Cluster,0.55,,,,"Underperforms product — circuit overhead"
+Rigetti Ankaa-3,5,GHZ,,,,,"No N2 detected — gate fidelity below threshold"
+IQM Garnet,5,GHZ,,,,,"No N2 detected — gate fidelity below threshold"
+IQM Emerald,5,GHZ,,,,,"No N2 detected — gate fidelity below threshold"
