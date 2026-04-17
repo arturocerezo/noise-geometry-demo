@@ -43,7 +43,7 @@ noise-geometry-demo/
 │   └── shot_budget_comparison.png     ← Plot 3
 └── docs/
     ├── OnePager_v1.1_EN.pdf           ← Executive summary
-    └── WhitePaper_v1.1.pdf            ← Technical white paper
+    └── Noise-Geometry-Optimization-Layer_WhitePaper_v1.1.pdf            ← Technical white paper
 ```
 
 ## Quick start
@@ -51,7 +51,7 @@ noise-geometry-demo/
 ### Simulation mode (no hardware access needed)
 
 ```bash
-git clone https://github.com/[your-username]/noise-geometry-demo.git
+git clone https://github.com/arturocerezo/noise-geometry-demo.git
 cd noise-geometry-demo
 pip install -r requirements.txt
 jupyter notebook ghz9_structural_robustness_demo.ipynb
